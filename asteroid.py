@@ -10,6 +10,7 @@ class Asteroid(CircleShape) :
         self.x = x
         self.y = y
         self.radius = radius
+        self.hitbox_radius = self.radius
 
     def draw(self, surface) :
         pygame.draw.circle(surface, "white", self.position, self.radius, LINE_WIDTH)
